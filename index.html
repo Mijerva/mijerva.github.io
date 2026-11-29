@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mijerva</title>
-<meta name="description" content="Small tools for Windows and Linux: SoftKVM, EpsonReset, TRCC-LCD, DeadLockMedic and JobbHunter.">
+<meta name="description" content="Small tools for Windows and Linux: SoftKVM, EpsonReset, TRCC-LCD, DeadLockMedic, JobbHunter, FilmFlow and camera-import.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Ruluko-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -361,6 +361,166 @@
       <text x="1130" y="330" font-size="76">86 %</text>
       <text class="muted" x="1130" y="374" font-size="22">6 of 7 confirmed</text>
       <text class="muted" x="640" y="620" font-size="24">Unknown earns nothing. A confirmed mandatory gap rules a job out whatever the percentage.</text>
+    </g>
+  </svg>
+</template>
+
+<template id="pic-filmflow-app">
+  <svg class="pic" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <rect class="ground" x="80" y="40" width="1120" height="640" rx="14"/>
+    <rect class="stroke" x="80" y="40" width="1120" height="640" rx="14"/>
+    <text x="116" y="92" font-size="28">FilmFlow</text>
+    <rect class="ink" x="250" y="64" width="180" height="42" rx="8"/>
+    <text class="on-acc" x="340" y="92" font-size="20" text-anchor="middle">Export JPEG</text>
+    <text class="muted" x="456" y="92" font-size="19">Left/Right: look</text>
+    <rect class="sunk" x="112" y="130" width="140" height="94" rx="6"/>
+    <rect class="stroke-acc" x="112" y="130" width="140" height="94" rx="6" style="stroke-width:4"/>
+    <rect class="sunk" x="112" y="240" width="140" height="94" rx="6"/>
+    <rect class="sunk" x="112" y="350" width="140" height="94" rx="6"/>
+    <rect class="sunk" x="112" y="460" width="140" height="94" rx="6"/>
+    <rect class="sunk" x="280" y="130" width="600" height="360" rx="6"/>
+    <path class="acc" d="M280 420l130-120l90 70l120-140l150 130l110-60V490H280z"/>
+    <circle class="ink" cx="760" cy="200" r="30"/>
+    <path class="stroke" d="M380 130v360M780 130v360" style="stroke-width:3"/>
+    <rect class="stroke" x="380" y="130" width="400" height="360" style="stroke-width:3"/>
+    <text class="on-acc" x="580" y="460" font-size="26" text-anchor="middle" font-style="italic">the first light of the year</text>
+    <g font-size="18">
+      <text x="910" y="150">Exposure</text>
+      <rect class="sunk" x="910" y="162" width="250" height="8" rx="4"/>
+      <circle class="acc" cx="1035" cy="166" r="11"/>
+      <text x="910" y="212">Contrast</text>
+      <rect class="sunk" x="910" y="224" width="250" height="8" rx="4"/>
+      <circle class="acc" cx="1080" cy="228" r="11"/>
+      <text x="910" y="274">Grain</text>
+      <rect class="sunk" x="910" y="286" width="250" height="8" rx="4"/>
+      <circle class="acc" cx="960" cy="290" r="11"/>
+      <text x="910" y="344">Crop</text>
+      <rect class="sunk" x="910" y="358" width="70" height="36" rx="6"/>
+      <text x="945" y="382" text-anchor="middle">1:1</text>
+      <rect class="ink" x="990" y="358" width="70" height="36" rx="6"/>
+      <text class="on-acc" x="1025" y="382" text-anchor="middle">4:5</text>
+      <rect class="sunk" x="1070" y="358" width="90" height="36" rx="6"/>
+      <text x="1115" y="382" text-anchor="middle">9:16</text>
+      <text x="910" y="436">Caption</text>
+      <rect class="sunk" x="910" y="448" width="250" height="40" rx="6"/>
+      <text class="muted" x="922" y="474">the first light of the ...</text>
+    </g>
+    <g font-size="18" text-anchor="middle">
+      <rect class="sunk" x="280" y="520" width="150" height="100" rx="6"/>
+      <rect class="sunk" x="446" y="520" width="150" height="100" rx="6"/>
+      <rect class="sunk" x="612" y="520" width="150" height="100" rx="6"/>
+      <rect class="stroke-acc" x="612" y="520" width="150" height="100" rx="6" style="stroke-width:4"/>
+      <rect class="sunk" x="778" y="520" width="150" height="100" rx="6"/>
+      <rect class="sunk" x="944" y="520" width="150" height="100" rx="6"/>
+      <text x="355" y="650">Original</text>
+      <text x="521" y="650">Classic Chrome</text>
+      <text x="687" y="650">Velvia</text>
+      <text x="853" y="650">Kodak Gold</text>
+      <text x="1019" y="650">Petrol Night</text>
+    </g>
+  </svg>
+</template>
+
+<template id="pic-filmflow-astro">
+  <svg class="pic" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <!-- A night sky stays dark in both themes, so these colours are fixed. -->
+    <rect x="90" y="110" width="470" height="330" rx="10" fill="#14171c"/>
+    <g fill="#6b7280">
+      <circle cx="190" cy="170" r="2"/><circle cx="330" cy="210" r="2.5"/><circle cx="460" cy="160" r="2"/><circle cx="250" cy="300" r="2"/><circle cx="420" cy="330" r="2.5"/>
+    </g>
+    <path fill="#3a3a3c" d="M90 440v-50l70-30l60 30l80-50l90 40l70-20l100 40v40z"/>
+    <path class="stroke-acc" d="M600 275h80m-24 -24l24 24l-24 24"/>
+    <rect x="720" y="110" width="470" height="330" rx="10" fill="#14171c"/>
+    <path fill="#8fb3b9" d="M800 110c60 90 120 160 200 230c40 35 80 70 110 100h-120c-60-50-110-100-160-160c-40-50-70-110-90-170z" opacity=".55"/>
+    <path fill="#3a3a3c" d="M720 440v-50l70-30l60 30l80-50l90 40l70-20l100 40v40z"/>
+    <g fill="#eef0f2">
+      <circle cx="780" cy="150" r="3"/><circle cx="820" cy="250" r="2.5"/><circle cx="870" cy="180" r="3.5"/><circle cx="910" cy="300" r="2.5"/><circle cx="960" cy="140" r="3"/>
+      <circle cx="990" cy="230" r="2"/><circle cx="1040" cy="170" r="3.5"/><circle cx="1060" cy="290" r="2.5"/><circle cx="1110" cy="200" r="3"/><circle cx="1150" cy="140" r="2.5"/>
+      <circle cx="760" cy="300" r="2"/><circle cx="940" cy="250" r="2"/><circle cx="1010" cy="330" r="3"/><circle cx="1130" cy="330" r="2"/><circle cx="850" cy="340" r="2.5"/>
+      <circle cx="900" cy="230" r="1.8"/><circle cx="1080" cy="240" r="1.8"/><circle cx="800" cy="190" r="1.8"/><circle cx="1170" cy="260" r="2"/><circle cx="980" cy="190" r="1.8"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="325" y="500" font-size="32">Straight from the camera</text>
+      <text class="muted" x="325" y="540" font-size="22">a RAW night shot, nearly black</text>
+      <text x="955" y="500" font-size="32">Night sky mode</text>
+      <text class="muted" x="955" y="540" font-size="22">stars and the Milky Way lifted out</text>
+      <text class="muted" x="640" y="640" font-size="24">Works on the RAW data, removes light-pollution glow and keeps star colours.</text>
+    </g>
+  </svg>
+</template>
+
+<template id="pic-camera-flow">
+  <svg class="pic" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <g transform="translate(210 280)">
+      <rect class="sunk" x="-140" y="-80" width="280" height="180" rx="22"/>
+      <rect class="stroke" x="-140" y="-80" width="280" height="180" rx="22"/>
+      <rect class="sunk" x="60" y="-110" width="64" height="30" rx="6"/>
+      <rect class="stroke" x="60" y="-110" width="64" height="30" rx="6"/>
+      <circle class="ink" cx="-10" cy="10" r="62"/>
+      <circle class="acc" cx="-10" cy="10" r="34"/>
+      <path class="stroke" d="M140 40h60" style="stroke-width:5"/>
+    </g>
+    <path class="stroke-acc" d="M420 280h70m-22 -22l22 22l-22 22"/>
+    <g transform="translate(700 280)">
+      <rect class="sunk" x="-170" y="-150" width="340" height="300" rx="12"/>
+      <rect class="stroke" x="-170" y="-150" width="340" height="300" rx="12"/>
+      <text x="-144" y="-104" font-size="22">New files on your camera</text>
+      <g font-size="20">
+        <rect class="acc" x="-144" y="-74" width="24" height="24" rx="4"/>
+        <text x="-108" y="-54">Photos (JPG): 16 files</text>
+        <rect class="acc" x="-144" y="-34" width="24" height="24" rx="4"/>
+        <text x="-108" y="-14">RAW photos: 16 files</text>
+        <rect class="stroke" x="-144" y="6" width="24" height="24" rx="4" style="stroke-width:3"/>
+        <text x="-108" y="26">Videos: 1 file, 11.8 GB</text>
+      </g>
+      <rect class="ink" x="-144" y="74" width="140" height="48" rx="8"/>
+      <text class="on-acc" x="-74" y="105" font-size="20" text-anchor="middle">Import</text>
+      <rect class="ground" x="12" y="74" width="132" height="48" rx="8"/>
+      <text x="78" y="105" font-size="20" text-anchor="middle">Not now</text>
+    </g>
+    <path class="stroke-acc" d="M910 280h70m-22 -22l22 22l-22 22"/>
+    <g transform="translate(1000 160)" font-size="22">
+      <text x="0" y="0">Pictures\Camera</text>
+      <path class="stroke" d="M14 18v190M14 58h26M14 208h26" style="stroke-width:3"/>
+      <text x="48" y="66">2026-09-28</text>
+      <path class="stroke" d="M62 82v84M62 106h22M62 136h22M62 166h22" style="stroke-width:3"/>
+      <text class="muted" x="92" y="114">JPG</text>
+      <text class="muted" x="92" y="144">RAW</text>
+      <text class="muted" x="92" y="174">Video</text>
+      <text x="48" y="216">Edited</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="210" y="470" font-size="30">Plug in the camera</text>
+      <text class="muted" x="210" y="508" font-size="22">or its SD card</text>
+      <text x="700" y="470" font-size="30">Pick what to import</text>
+      <text class="muted" x="700" y="508" font-size="22">unticked files wait for next time</text>
+      <text x="1085" y="470" font-size="30">Sorted by day</text>
+      <text class="muted" x="1085" y="508" font-size="22">and by file type</text>
+      <text class="muted" x="640" y="640" font-size="24">Runs in the background from sign-in. Nothing on the card is changed or deleted.</text>
+    </g>
+  </svg>
+</template>
+
+<template id="pic-camera-safe">
+  <svg class="pic" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <text x="120" y="110" font-size="38">Every file, once, exactly</text>
+    <g font-size="26">
+      <rect class="sunk" x="120" y="160" width="1040" height="96" rx="10"/>
+      <path class="stroke-acc" d="M156 208l14 14l26 -28" style="stroke-width:6"/>
+      <text x="230" y="200">Only new files are copied</text>
+      <text class="muted" x="230" y="236" font-size="20">a list remembers what came over, even after you move or delete it</text>
+      <rect class="sunk" x="120" y="276" width="1040" height="96" rx="10"/>
+      <path class="stroke-acc" d="M156 324l14 14l26 -28" style="stroke-width:6"/>
+      <text x="230" y="316">Every copy is checked</text>
+      <text class="muted" x="230" y="352" font-size="20">a SHA-256 checksum of the copy must match the original</text>
+      <rect class="sunk" x="120" y="392" width="1040" height="96" rx="10"/>
+      <path class="stroke-acc" d="M156 440l14 14l26 -28" style="stroke-width:6"/>
+      <text x="230" y="432">Nothing is overwritten</text>
+      <text class="muted" x="230" y="468" font-size="20">a different photo with the same name is saved beside it</text>
+      <rect class="sunk" x="120" y="508" width="1040" height="96" rx="10"/>
+      <path class="stroke-acc" d="M156 556l14 14l26 -28" style="stroke-width:6"/>
+      <text x="230" y="548">The card is left alone</text>
+      <text class="muted" x="230" y="584" font-size="20">you format it in the camera when you are ready</text>
     </g>
   </svg>
 </template>

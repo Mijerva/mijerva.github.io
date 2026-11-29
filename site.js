@@ -32,6 +32,18 @@
       headline: "Swedish job ads, checked against what you can do.",
       about: "A Windows app that collects real Swedish job ads and compares each requirement with the skills and experience you enter. It shows which requirements you meet, which need a check, and why. Your profile and the ads stay in a database on your PC.",
       note: "Not released yet. The match scores are still being checked by hand against real ads."
+    },
+    filmflow: {
+      name: "FilmFlow", state: "In development", repo: "https://github.com/Mijerva",
+      headline: "Film looks for your camera's photos, in one small app.",
+      about: "A Windows photo editor. Drag in JPG or RAW files, pick from 13 film looks shown on your own photo, then crop for Instagram, add a caption and export a full-size JPEG. Night sky mode lifts stars and the Milky Way out of a dark RAW shot. One file, about 21 MB, nothing to install.",
+      note: "Not released yet. The film looks are my own interpretations, not official emulations."
+    },
+    camera: {
+      name: "camera-import", state: "In development", repo: "https://github.com/Mijerva",
+      headline: "Plug in the camera. The photos sort themselves.",
+      about: "For Sony cameras on Windows. When the camera or its SD card is connected, a small window asks what to import. Photos and videos are copied to Pictures, sorted by the day they were taken and by file type, and checked after copying.",
+      note: "Not released yet. Tested with a Sony a6400."
     }
   };
   // Pictures of the same project sit together, so the text only changes when
@@ -57,7 +69,15 @@
     { p: "jobb", pic: "pic-jobb-app", cap: "The app",
       desc: "The JobbHunter window: a list of jobs with match percentages, and the selected job's requirements, each marked as met or needing a check, with a confirmed match of 86 %." },
     { p: "jobb", pic: "pic-jobb-match", cap: "How a match is scored",
-      desc: "An ad's requirements are compared with your qualifications. Two mandatory requirements are met and one preferred requirement is unknown, which gives a confirmed match of 86 %. A confirmed mandatory gap rules a job out whatever the percentage." }
+      desc: "An ad's requirements are compared with your qualifications. Two mandatory requirements are met and one preferred requirement is unknown, which gives a confirmed match of 86 %. A confirmed mandatory gap rules a job out whatever the percentage." },
+    { p: "filmflow", pic: "pic-filmflow-app", cap: "The editor",
+      desc: "The FilmFlow window: photos on the left, the photo in the middle cropped to 4:5 with a caption, sliders, crop sizes and a caption box on the right, and a strip of film looks below: Original, Classic Chrome, Velvia, Kodak Gold and Petrol Night." },
+    { p: "filmflow", pic: "pic-filmflow-astro", cap: "Night sky mode",
+      desc: "A nearly black RAW night shot next to the same shot after night sky mode, with many stars and the Milky Way showing. It works on the RAW data, removes light-pollution glow and keeps star colours." },
+    { p: "camera", pic: "pic-camera-flow", cap: "How it works",
+      desc: "A camera is plugged in, a window asks which files to import with JPG, RAW and video checkboxes, and the files land in Pictures, Camera, in a folder per day with JPG, RAW and Video inside. Runs in the background from sign-in. Nothing on the card is changed or deleted." },
+    { p: "camera", pic: "pic-camera-safe", cap: "Every file, once, exactly",
+      desc: "Only new files are copied, every copy is checked against the original with a SHA-256 checksum, nothing is overwritten, and the card is left alone." }
   ];
   const INTERVAL = 5200;
   const $ = id => document.getElementById(id);
